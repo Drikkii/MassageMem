@@ -103,6 +103,8 @@ Routes, title, description and sitemap priorities are defined in `js/site-config
 
 Developed by [Drikki](https://github.com/Drikkii) — [github.com/Drikkii/MassageMem](https://github.com/Drikkii/MassageMem)
 
+Author: [Pavel (Drikkii)](https://github.com/Drikkii), full-stack JS/TS developer.
+
 ---
 
 ## Русская версия (Russian version)
