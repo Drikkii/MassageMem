@@ -1,3 +1,112 @@
+# MassageMem — Website of Ekaterina Mukhina
+
+Official website of massage therapist and aesthetic cosmetology specialist **Ekaterina Mukhina** (brand **SPA Expert**) in Kaliningrad.
+
+- **Production:** [https://spaexpert-em.ru](https://spaexpert-em.ru)
+- **Demo (GitHub Pages):** [https://drikkii.github.io/MassageMem/](https://drikkii.github.io/MassageMem/)
+
+---
+
+## About the Project
+
+A static multi-page business-card website with online booking, a price list, contacts and request forms. The home page also serves as the "About the Specialist" section.
+
+Main goals of the site:
+
+- presenting services (face and body massage, aesthetic cosmetology, mentoring);
+- online booking via **DIKIDI**;
+- SEO for queries such as "massage Kaliningrad", "SPA Expert", "Thai massage" and others;
+- integration with **Yandex.Metrica**, **Google Analytics 4** and **Yandex.Maps**.
+
+---
+
+## Technologies
+
+| Category | Stack |
+|-----------|------|
+| Markup | HTML5 |
+| Styles | CSS3 (custom properties, responsive layout) |
+| Scripts | Vanilla JavaScript (no React/Vue) |
+| Fonts | Google Fonts — Cormorant Garamond, Montserrat |
+| Images | WebP |
+| Backend | PHP 8+ (form submission via SMTP) |
+| Hosting | Beget (`public_html/`) |
+| Web server | Apache (`.htaccess`: redirects, MIME types) |
+| Build | Node.js (dev scripts only: sitemap, image conversion) |
+| Analytics | Yandex.Metrica, Google Analytics 4 |
+| Booking | DIKIDI widget |
+| SEO | JSON-LD (Schema.org), Open Graph, sitemap.xml, robots.txt |
+
+No frameworks or CMS are **used** — the site is hand-built from HTML pages and reusable partials.
+
+---
+
+## Project Structure
+
+```
+MassageMem/
+├── index.html              # Home ("About the Specialist")
+├── price.html              # Price list
+├── test.html               # Quiz "Which massage to choose"
+├── contacts.html           # Contacts
+├── mentoring.html          # Mentoring
+├── salons.html             # Partnership with salons
+├── privacy.html            # Privacy policy
+├── css/
+│   └── style.css           # Main styles
+├── js/
+│   ├── site-config.js      # Site configuration (contacts, SEO, routes)
+│   ├── layout.js           # Header, footer, meta tags, JSON-LD
+│   ├── schema-boot.js      # Early loading of JSON-LD into <head>
+│   ├── main.js             # UI: menu, lightbox, price list, contacts
+│   ├── analytics.js        # Metrica and GA4
+│   ├── forms.js            # Form submission
+│   └── candle-smoke-loader.js
+├── partials/
+│   ├── header.html
+│   ├── footer.html
+│   └── location.html       # Yandex map block
+├── api/
+│   ├── lead.php            # Request handler
+│   ├── smtp.php            # SMTP client
+│   ├── config.example.php  # Mail configuration example
+│   └── config.php          # Local config
+├── scripts/
+│   ├── generate-sitemap.js # Generates sitemap.xml from site-config.js
+│   └── convert-to-webp.js  # Converts images to WebP
+├── img/                    # Images
+├── favicon/                # Site icons
+├── sitemap.xml
+├── robots.txt
+├── site.webmanifest
+├── .htaccess
+└── yandex_*.html           # Yandex.Webmaster verification file
+```
+
+---
+
+## Pages
+
+| Page | URL | Purpose |
+|----------|-----|------------|
+| Home / About the Specialist | `/` | Description, services, work experience |
+| Price list | `/price.html` | Massage menu and contraindications |
+| Quiz | `/test.html` | Choosing a type of massage (in development) |
+| Contacts | `/contacts.html` | Address, phone, messengers |
+| Mentoring | `/mentoring.html` | Training for specialists |
+| Salons | `/salons.html` | Partnership with salons |
+| Policy | `/privacy.html` | Privacy policy |
+
+Routes, title, description and sitemap priorities are defined in `js/site-config.js` → `routes`.
+
+## Author
+
+Developed by [Drikki](https://github.com/Drikkii) — [github.com/Drikkii/MassageMem](https://github.com/Drikkii/MassageMem)
+
+---
+
+## Русская версия (Russian version)
+
 # MassageMem — сайт Екатерины Мухиной
 
 Официальный сайт массажиста и мастера эстетической косметологии **Екатерины Мухиной** (бренд **SPA Expert**) в Калининграде.
